@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curb — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; background: #0A0A0B; color: #FFFFFF; max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; line-height: 1.6; }
+  header { text-align: center; margin-bottom: 48px; padding-bottom: 24px; border-bottom: 1px solid #2A2A30; }
+  .logo { display: inline-block; width: 64px; height: 64px; background: #3D2A6E; border-radius: 14px; line-height: 64px; font-size: 36px; font-weight: bold; color: #FFFFFF; margin-bottom: 16px; }
+  h1 { font-size: 28px; font-weight: 600; margin: 0 0 8px; }
+  h2 { font-size: 22px; font-weight: 600; margin-top: 40px; color: #7B5BD9; }
+  .meta { color: #9999A0; font-size: 14px; }
+  p, li { color: #DDDDDD; font-size: 16px; }
+  ul { padding-left: 20px; }
+  .highlight { background: #16161A; border-left: 3px solid #7B5BD9; padding: 16px 20px; margin: 24px 0; border-radius: 6px; }
+  .highlight strong { color: #7B5BD9; }
+  a { color: #7B5BD9; }
+  footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid #2A2A30; color: #5A5A60; font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">C</div>
+  <h1>Curb — Privacy Policy</h1>
+  <div class="meta">Effective: May 10, 2026 · Last updated: May 10, 2026</div>
+</header>
+
+<div class="highlight">
+  <p><strong>Short version:</strong> Curb collects nothing. Stores nothing on our servers. Sends nothing to third parties. Your data never leaves your iPhone. We have no ability to see, sell, or share what you do with Curb because we never receive it in the first place.</p>
+</div>
+
+<h2>1. Who we are</h2>
+<p>Curb is an iOS app developed by Hans Studio. It blocks distracting apps on your iPhone for time-boxed focus sessions, using Apple's official Screen Time framework (FamilyControls + DeviceActivity + ManagedSettings).</p>
+
+<h2>2. What Curb does NOT do</h2>
+<ul>
+  <li>❌ <strong>No accounts.</strong> You never create a username, email, or password.</li>
+  <li>❌ <strong>No analytics.</strong> No Google Analytics, Firebase, Mixpanel, Amplitude, or any third-party SDK.</li>
+  <li>❌ <strong>No advertising.</strong> No ad networks, no tracking pixels, no affiliate links.</li>
+  <li>❌ <strong>No cloud sync.</strong> No iCloud Drive, no Curb-owned servers, no data transfer.</li>
+  <li>❌ <strong>No crash reporting.</strong> No Sentry, no Bugsnag, no Crashlytics.</li>
+  <li>❌ <strong>No selling or sharing your data.</strong> Because there is no data to sell.</li>
+</ul>
+
+<h2>3. What Curb stores locally on your device</h2>
+<p>Everything Curb needs to function is stored only on your iPhone, in three places:</p>
+<ul>
+  <li><strong>SwiftData (local database):</strong> Your focus session history (start time, planned duration, actual duration, whether you ended early, how many apps were blocked). Used to show your weekly streak and total focus time.</li>
+  <li><strong>App Group UserDefaults:</strong> The opaque app tokens for the apps you chose to block. These tokens are issued by iOS Screen Time and are not human-readable identifiers — they cannot be used to recover the original app names off-device.</li>
+  <li><strong>iOS UserDefaults:</strong> Your preference flags (haptic intensity, Live Activity on/off, custom durations).</li>
+</ul>
+<p>All three are local to your iPhone. Uninstalling Curb deletes all of them.</p>
+
+<h2>4. Apple permissions Curb requests</h2>
+<ul>
+  <li><strong>Screen Time access (FamilyControls):</strong> Required to apply the shield that blocks your chosen apps during a focus session. iOS asks you for this explicitly. Curb never sees the actual app data — Apple's frameworks handle the blocking on-device.</li>
+  <li><strong>Live Activities &amp; Dynamic Island:</strong> So your countdown is visible on the Lock Screen without unlocking your phone.</li>
+  <li><strong>Notifications (optional):</strong> Only used for "session ended" reminders. You can disable in Settings → Notifications.</li>
+</ul>
+
+<h2>5. Children's privacy (COPPA)</h2>
+<p>Curb is not directed at children under 13. Curb does not knowingly collect any information from children — and since we collect nothing from anyone, this is structurally the case. Parents using Curb for their child's iPhone via Apple's Family Sharing should review Apple's own privacy practices.</p>
+
+<h2>6. Purchases</h2>
+<p>Curb is sold as a one-time $2.99 in-app purchase via Apple's StoreKit. Apple handles your payment information; we never see your credit card or Apple ID. Apple shares only an anonymous purchase confirmation with us, which Curb uses to unlock the app for you.</p>
+
+<h2>7. Third-party services</h2>
+<p><strong>Apple is the only third party Curb interacts with</strong>, and only for in-app purchase verification. No other vendors, no analytics platforms, no marketing tools, no ad networks. Curb has zero outbound network requests during normal use.</p>
+
+<h2>8. Your rights</h2>
+<p>Because Curb has no data about you, there is no data to request, export, correct, or delete from us. To delete the data Curb holds about you on your device, simply uninstall Curb. That is the complete deletion process.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If we ever change Curb to introduce data collection (we have no plans to), this policy will be updated and the change will be communicated through an App Store update note before it takes effect.</p>
+
+<h2>10. Contact</h2>
+<p>Questions or concerns? Email <a href="mailto:hans118063604@gmail.com">hans118063604@gmail.com</a>.</p>
+
+<footer>
+  © 2026 Hans Studio · Curb is a trademark of Hans Studio.<br>
+  This policy is published in plain HTML with no scripts, no trackers, no cookies. Right-click → View Source to verify.
+</footer>
+</body>
+</html>
